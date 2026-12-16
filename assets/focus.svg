@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121A2C"/><stop offset="1" stop-color="#0B111E"/></linearGradient>
+    <style>
+      .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace}
+      .sans{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+      .card{opacity:0;animation:up .7s forwards}
+      .c1{animation-delay:.1s}.c2{animation-delay:.35s}.c3{animation-delay:.6s}.c4{animation-delay:.85s}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .bar{transform-origin:left;animation:grow 1.6s 1s both cubic-bezier(.2,.8,.2,1)}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="18" fill="#0A0F1B" stroke="#1F2A40"/>
+  <text x="40" y="42" class="mono" font-size="15" fill="#5B6785">$ cat focus.json</text>
+
+  <g class="card c1"><rect x="40" y="64" width="265" height="152" rx="14" fill="url(#g)" stroke="#1F2A40"/>
+    <text x="64" y="104" font-size="26">🛒</text>
+    <text x="64" y="142" class="sans" font-size="20" font-weight="700" fill="#E6EAF2">Retail &amp; Sales</text>
+    <text x="64" y="168" class="sans" font-size="14" fill="#8C98B4">Multi-shift teams, call center,</text>
+    <text x="64" y="188" class="sans" font-size="14" fill="#8C98B4">social selling</text>
+    <rect class="bar" x="64" y="200" width="200" height="4" rx="2" fill="#F5C542"/></g>
+
+  <g class="card c2"><rect x="325" y="64" width="265" height="152" rx="14" fill="url(#g)" stroke="#1F2A40"/>
+    <text x="349" y="104" font-size="26">📈</text>
+    <text x="349" y="142" class="sans" font-size="20" font-weight="700" fill="#E6EAF2">Growth Marketing</text>
+    <text x="349" y="168" class="sans" font-size="14" fill="#8C98B4">Meta Ads, funnels,</text>
+    <text x="349" y="188" class="sans" font-size="14" fill="#8C98B4">e-commerce growth</text>
+    <rect class="bar" x="349" y="200" width="190" height="4" rx="2" fill="#60A5FA"/></g>
+
+  <g class="card c3"><rect x="610" y="64" width="265" height="152" rx="14" fill="url(#g)" stroke="#1F2A40"/>
+    <text x="634" y="104" font-size="26">🧩</text>
+    <text x="634" y="142" class="sans" font-size="20" font-weight="700" fill="#E6EAF2">ERP &amp; Operations</text>
+    <text x="634" y="168" class="sans" font-size="14" fill="#8C98B4">Odoo, KPIs, commission</text>
+    <text x="634" y="188" class="sans" font-size="14" fill="#8C98B4">&amp; reporting systems</text>
+    <rect class="bar" x="634" y="200" width="210" height="4" rx="2" fill="#34D399"/></g>
+
+  <g class="card c4"><rect x="895" y="64" width="265" height="152" rx="14" fill="url(#g)" stroke="#1F2A40"/>
+    <text x="919" y="104" font-size="26">🤖</text>
+    <text x="919" y="142" class="sans" font-size="20" font-weight="700" fill="#E6EAF2">AI-Built Tools</text>
+    <text x="919" y="168" class="sans" font-size="14" fill="#8C98B4">Automations, dashboards,</text>
+    <text x="919" y="188" class="sans" font-size="14" fill="#8C98B4">internal apps</text>
+    <rect class="bar" x="919" y="200" width="180" height="4" rx="2" fill="#C084FC"/></g>
+</svg>

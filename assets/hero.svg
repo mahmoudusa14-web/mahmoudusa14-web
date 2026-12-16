@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/><stop offset="1" stop-color="#0E1424"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5C542"/><stop offset="0.5" stop-color="#FFE7A3"/><stop offset="1" stop-color="#F59E0B"/>
+      <animate attributeName="x1" values="0;-1;0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#F5C542" stop-opacity="0.18"/><stop offset="1" stop-color="#F5C542" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1C2538" stroke-width="1"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="clip"><rect width="1200" height="380" rx="20"/></clipPath>
+    <style>
+      .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace}
+      .sans{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+      .role{opacity:0;animation:cycle 9s infinite}
+      .r2{animation-delay:3s}.r3{animation-delay:6s}
+      @keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,30%{opacity:1;transform:translateY(0)}34%,100%{opacity:0;transform:translateY(-8px)}}
+      .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+      .scan{animation:scan 5s linear infinite}@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(420px)}}
+      .orb{transform-origin:940px 190px;animation:spin 24s linear infinite}
+      .orb2{transform-origin:940px 190px;animation:spin 16s linear infinite reverse}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
+      .in{opacity:0;animation:fade 1s .3s forwards}@keyframes fade{to{opacity:1}}
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)" opacity="0.55"/>
+    <rect width="1200" height="380" fill="url(#glow)"/>
+    <rect class="scan" x="0" y="0" width="1200" height="2" fill="#F5C542" opacity="0.08"/>
+
+    <!-- top bar -->
+    <circle cx="36" cy="34" r="6" fill="#FF5F57"/><circle cx="56" cy="34" r="6" fill="#FEBC2E"/><circle cx="76" cy="34" r="6" fill="#28C840"/>
+    <text x="104" y="39" class="mono" font-size="13" fill="#5B6785">~/mahmoud — profile.sh</text>
+    <g class="pulse"><circle cx="1110" cy="34" r="5" fill="#28C840"/></g>
+    <text x="1124" y="39" class="mono" font-size="13" fill="#7C8AA8">online</text>
+
+    <g class="in">
+      <text x="60" y="112" class="mono" font-size="16" fill="#5B6785">$ whoami</text>
+      <text x="56" y="200" class="sans" font-size="92" font-weight="800" letter-spacing="6" fill="url(#gold)">MAHMOUD</text>
+      <text x="62" y="236" class="sans" font-size="22" fill="#9AA6C2">General Manager  ·  محمود</text>
+    </g>
+
+    <g class="mono" font-size="22">
+      <text x="62" y="290" fill="#F5C542">&gt;</text>
+      <text x="88" y="290" fill="#E6EAF2" class="role">Leading retail &amp; e-commerce growth</text>
+      <text x="88" y="290" fill="#E6EAF2" class="role r2">Running sales teams, ERP &amp; data</text>
+      <text x="88" y="290" fill="#E6EAF2" class="role r3">Building business tools with AI</text>
+    </g>
+    <rect class="cur" x="560" y="272" width="12" height="24" fill="#F5C542" opacity="0"/>
+
+    <text x="62" y="340" class="mono" font-size="14" fill="#5B6785">📍 Cairo, Egypt   ·   🏢 THK Group   ·   🎓 Cairo University — Commerce</text>
+
+    <!-- orbit emblem -->
+    <circle cx="940" cy="190" r="118" fill="none" stroke="#1F2A40" stroke-width="1"/>
+    <g class="orb">
+      <circle cx="940" cy="190" r="118" fill="none" stroke="#F5C542" stroke-width="2" stroke-dasharray="40 700" stroke-linecap="round"/>
+      <circle cx="1058" cy="190" r="6" fill="#F5C542"/>
+    </g>
+    <circle cx="940" cy="190" r="82" fill="none" stroke="#1F2A40" stroke-width="1"/>
+    <g class="orb2">
+      <circle cx="940" cy="190" r="82" fill="none" stroke="#60A5FA" stroke-width="2" stroke-dasharray="24 500" stroke-linecap="round"/>
+      <circle cx="858" cy="190" r="4" fill="#60A5FA"/>
+    </g>
+    <circle cx="940" cy="190" r="56" fill="#F5C542" opacity="0.25" filter="url(#blur)"/>
+    <circle cx="940" cy="190" r="50" fill="#0B1120" stroke="#F5C542" stroke-width="2"/>
+    <text x="940" y="208" text-anchor="middle" class="sans" font-size="52" font-weight="800" fill="url(#gold)">M</text>
+
+    <g class="mono" font-size="12" fill="#7C8AA8">
+      <text x="1072" y="96">Odoo</text><text x="790" y="96">Meta Ads</text>
+      <text x="1080" y="300">AI</text><text x="780" y="300">Sales</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="20" fill="none" stroke="#1F2A40"/>
+</svg>
