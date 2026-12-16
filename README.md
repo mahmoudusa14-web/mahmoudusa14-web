@@ -4,8 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A0F1B?style=for-the-badge&logo=linkedin&logoColor=F5C542" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0A0F1B?style=for-the-badge&logo=gmail&logoColor=F5C542" /></a>
+<a href="https://www.linkedin.com/in/mahmoud-abdullah-a3356a296"><img src="https://img.shields.io/badge/LinkedIn-0A0F1B?style=for-the-badge&logo=linkedin&logoColor=F5C542" /></a>
 <img src="https://komarev.com/ghpvc/?username=mahmoudusa14-web&style=for-the-badge&color=F5C542&labelColor=0A0F1B&label=VISITORS" />
 
 </div>
